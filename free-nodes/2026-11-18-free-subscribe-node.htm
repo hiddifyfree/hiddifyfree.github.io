@@ -375,9 +375,19 @@ A：部分固件支持“设备路由”功能，可指定手机、电脑走不�
     </div>
 <h4>FAQ</h4>
 <div class="panel panel-default">
-    <div class="panel-heading"><h5>Mihomo 可以同时管理多少节点？</h5></div>
+    <div class="panel-heading"><h5>如何检查 Clash 连接失败的日志以定位问题？</h5></div>
     <div class="panel-body">
-        Mihomo 可以管理大量节点，理论上没有固定上限。通过策略组和节点分类，用户可以轻松管理数百个节点，同时进行测速和自动切换。<hr />    </div>
+        打开 Clash 的日志面板或查看配置目录下的 log 文件，观察报错信息如 DNS 解析失败、节点拒绝连接或 TLS 握手错误。根据关键字（例如 timeout、refused、certificate）逐项排查并比对服务器配置。<hr />    </div>
+</div>
+<div class="panel panel-default">
+    <div class="panel-heading"><h5>VLESS + XTLS 模式在移动网络下表现如何？</h5></div>
+    <div class="panel-body">
+        XTLS 降低加密开销，减少握手次数，适合高延迟或不稳定的移动网络。结合策略组和多出口节点，可提升访问速度和连接稳定性，确保用户体验流畅。<hr />    </div>
+</div>
+<div class="panel panel-default">
+    <div class="panel-heading"><h5>V2Ray 的路由规则如何实现国内直连？</h5></div>
+    <div class="panel-body">
+        通过配置域名列表或 IP 段，将国内流量指向直连出口，而国外流量走代理节点。结合策略组和定期更新规则，可保持国内访问速度，同时优化海外访问体验。<hr />    </div>
 </div>
 <div class="panel panel-default">
     <div class="panel-heading"><h5>Surfboard 支持按应用分流流量吗？</h5></div>
@@ -390,14 +400,9 @@ A：部分固件支持“设备路由”功能，可指定手机、电脑走不�
         Sing-box 支持按域名匹配流量，将不同应用流量分配到指定节点。结合策略组使用，可自动选择最优节点，提高访问速度和网络稳定性，实现精确流量管理。<hr />    </div>
 </div>
 <div class="panel panel-default">
-    <div class="panel-heading"><h5>V2Ray 的 QUIC 传输模式有哪些优势？</h5></div>
+    <div class="panel-heading"><h5>Matsuri 节点延迟排序功能如何使用？</h5></div>
     <div class="panel-body">
-        QUIC 传输减少握手次数，支持多路复用和 UDP 基础，降低延迟并提高吞吐量。在不稳定或高丢包环境下，QUIC 可保证视频、游戏或即时通讯的稳定性和流畅体验。<hr />    </div>
-</div>
-<div class="panel panel-default">
-    <div class="panel-heading"><h5>V2Ray 的路由规则如何实现国内直连？</h5></div>
-    <div class="panel-body">
-        通过配置域名列表或 IP 段，将国内流量指向直连出口，而国外流量走代理节点。结合策略组和定期更新规则，可保持国内访问速度，同时优化海外访问体验。<hr />    </div>
+        Matsuri 会自动测试节点延迟，并根据结果排序。用户可以选择延迟最低的节点使用，从而优化访问速度和稳定性，尤其适合游戏、视频和海外网站加速。<hr />    </div>
 </div>
 <div class="panel panel-default">
     <div class="panel-heading"><h5>Potatso Lite 可以管理多少个节点？</h5></div>
@@ -405,19 +410,14 @@ A：部分固件支持“设备路由”功能，可指定手机、电脑走不�
         Potatso Lite 可以管理数十个节点，适合轻量用户使用。虽然不支持批量自动更新，但可以手动添加和删除节点，结合策略组实现基本分流和管理功能。<hr />    </div>
 </div>
 <div class="panel panel-default">
-    <div class="panel-heading"><h5>VLESS + XTLS 模式在移动网络下表现如何？</h5></div>
+    <div class="panel-heading"><h5>V2Ray 的 QUIC 传输模式有哪些优势？</h5></div>
     <div class="panel-body">
-        XTLS 降低加密开销，减少握手次数，适合高延迟或不稳定的移动网络。结合策略组和多出口节点，可提升访问速度和连接稳定性，确保用户体验流畅。<hr />    </div>
+        QUIC 传输减少握手次数，支持多路复用和 UDP 基础，降低延迟并提高吞吐量。在不稳定或高丢包环境下，QUIC 可保证视频、游戏或即时通讯的稳定性和流畅体验。<hr />    </div>
 </div>
 <div class="panel panel-default">
-    <div class="panel-heading"><h5>如何检查 Clash 连接失败的日志以定位问题？</h5></div>
+    <div class="panel-heading"><h5>Mihomo 可以同时管理多少节点？</h5></div>
     <div class="panel-body">
-        打开 Clash 的日志面板或查看配置目录下的 log 文件，观察报错信息如 DNS 解析失败、节点拒绝连接或 TLS 握手错误。根据关键字（例如 timeout、refused、certificate）逐项排查并比对服务器配置。<hr />    </div>
-</div>
-<div class="panel panel-default">
-    <div class="panel-heading"><h5>Matsuri 节点延迟排序功能如何使用？</h5></div>
-    <div class="panel-body">
-        Matsuri 会自动测试节点延迟，并根据结果排序。用户可以选择延迟最低的节点使用，从而优化访问速度和稳定性，尤其适合游戏、视频和海外网站加速。<hr />    </div>
+        Mihomo 可以管理大量节点，理论上没有固定上限。通过策略组和节点分类，用户可以轻松管理数百个节点，同时进行测速和自动切换。<hr />    </div>
 </div>
 <div class="panel panel-default">
     <div class="panel-heading"><h5>Netch 支持游戏加速吗？</h5></div>
@@ -470,16 +470,16 @@ A：部分固件支持“设备路由”功能，可指定手机、电脑走不�
     </div>
     <div class="panel-body">
         <ul class="p-0 x-0" style="list-style: none;margin: 0;padding: 0;">
-                        <li class="py-2"><a href="/free-nodes/latest-hiddify-next-node-2026-11-19.htm" title="「11月19日」最高速度18.5M/S，2026年Hiddify每天更新免费订阅节点地址分享">「11月19日」最高速度18.5M/S，2026年Hiddify每天更新免费订阅节点地址分享</a><hr /></li>
-                        <li class="py-2"><a href="/free-nodes/2026-11-18-free-subscribe-node.htm" title="「11月18日」最高速度22M/S，2026年Hiddify每天更新免费订阅节点地址分享">「11月18日」最高速度22M/S，2026年Hiddify每天更新免费订阅节点地址分享</a><hr /></li>
-                        <li class="py-2"><a href="/free-nodes/2026-10-30-hiddify-next-node.htm" title="「10月30日」最高速度22.9M/S，2025年Hiddify每天更新免费订阅节点地址分享">「10月30日」最高速度22.9M/S，2025年Hiddify每天更新免费订阅节点地址分享</a><hr /></li>
+                        <li class="py-2"><a href="/free-nodes/2026-11-22-free-subscribe-node.htm" title="「11月22日」最高速度22.6M/S，2026年Hiddify每天更新免费订阅节点地址分享">「11月22日」最高速度22.6M/S，2026年Hiddify每天更新免费订阅节点地址分享</a><hr /></li>
+                        <li class="py-2"><a href="/free-nodes/node-share-links-2026-10-21.htm" title="「10月21日」最高速度19.1M/S，2025年Hiddify每天更新免费订阅节点地址分享">「10月21日」最高速度19.1M/S，2025年Hiddify每天更新免费订阅节点地址分享</a><hr /></li>
                         <li class="py-2"><a href="/free-nodes/latest-hiddify-next-node-2026-10-13.htm" title="「10月13日」最高速度20.8M/S，2025年Hiddify每天更新免费订阅节点地址分享">「10月13日」最高速度20.8M/S，2025年Hiddify每天更新免费订阅节点地址分享</a><hr /></li>
-                        <li class="py-2"><a href="/free-nodes/2026-10-16-hiddify-next-node.htm" title="「10月16日」最高速度19.6M/S，2025年Hiddify每天更新免费订阅节点地址分享">「10月16日」最高速度19.6M/S，2025年Hiddify每天更新免费订阅节点地址分享</a><hr /></li>
-                        <li class="py-2"><a href="/free-nodes/hiddify-next-node-github-2026-11-5.htm" title="「11月5日」最高速度19.8M/S，2025年Hiddify每天更新免费订阅节点地址分享">「11月5日」最高速度19.8M/S，2025年Hiddify每天更新免费订阅节点地址分享</a><hr /></li>
-                        <li class="py-2"><a href="/free-nodes/hiddify-next-windows-2026-10-29.htm" title="「10月29日」最高速度21.3M/S，2025年Hiddify每天更新免费订阅节点地址分享">「10月29日」最高速度21.3M/S，2025年Hiddify每天更新免费订阅节点地址分享</a><hr /></li>
-                        <li class="py-2"><a href="/free-nodes/free-node-subscribe-links-2026-10-25.htm" title="「10月25日」最高速度22.4M/S，2025年Hiddify每天更新免费订阅节点地址分享">「10月25日」最高速度22.4M/S，2025年Hiddify每天更新免费订阅节点地址分享</a><hr /></li>
-                        <li class="py-2"><a href="/free-nodes/hiddify-next-windows-2026-10-19.htm" title="「10月19日」最高速度18.3M/S，2025年Hiddify每天更新免费订阅节点地址分享">「10月19日」最高速度18.3M/S，2025年Hiddify每天更新免费订阅节点地址分享</a><hr /></li>
+                        <li class="py-2"><a href="/free-nodes/2026-10-20-hiddify-next-node.htm" title="「10月20日」最高速度19.3M/S，2025年Hiddify每天更新免费订阅节点地址分享">「10月20日」最高速度19.3M/S，2025年Hiddify每天更新免费订阅节点地址分享</a><hr /></li>
                         <li class="py-2"><a href="/free-nodes/2026-11-2-free-hiddify-next-node.htm" title="「11月2日」最高速度22.7M/S，2025年Hiddify每天更新免费订阅节点地址分享">「11月2日」最高速度22.7M/S，2025年Hiddify每天更新免费订阅节点地址分享</a><hr /></li>
+                        <li class="py-2"><a href="/free-nodes/free-high-speed-nodes-2026-10-23.htm" title="「10月23日」最高速度18.4M/S，2025年Hiddify每天更新免费订阅节点地址分享">「10月23日」最高速度18.4M/S，2025年Hiddify每天更新免费订阅节点地址分享</a><hr /></li>
+                        <li class="py-2"><a href="/free-nodes/2026-10-26-node-share.htm" title="「10月26日」最高速度21.4M/S，2025年Hiddify每天更新免费订阅节点地址分享">「10月26日」最高速度21.4M/S，2025年Hiddify每天更新免费订阅节点地址分享</a><hr /></li>
+                        <li class="py-2"><a href="/free-nodes/hiddify-next-node-github-2026-11-21.htm" title="「11月21日」最高速度19.7M/S，2026年Hiddify每天更新免费订阅节点地址分享">「11月21日」最高速度19.7M/S，2026年Hiddify每天更新免费订阅节点地址分享</a><hr /></li>
+                        <li class="py-2"><a href="/free-nodes/node-share-links-2026-11-11.htm" title="「11月11日」最高速度18.6M/S，2026年Hiddify每天更新免费订阅节点地址分享">「11月11日」最高速度18.6M/S，2026年Hiddify每天更新免费订阅节点地址分享</a><hr /></li>
+                        <li class="py-2"><a href="/free-nodes/2026-11-6-hiddify-next-github.htm" title="「11月6日」最高速度18.4M/S，2025年Hiddify每天更新免费订阅节点地址分享">「11月6日」最高速度18.4M/S，2025年Hiddify每天更新免费订阅节点地址分享</a><hr /></li>
                     </ul>
     </div>
 </div>
@@ -491,7 +491,7 @@ A：部分固件支持“设备路由”功能，可指定手机、电脑走不�
     <div class="panel-body">
         <ul class="p-0 x-0" style="list-style: none;margin: 0;padding: 0;">
                         <li class="py-2">
-                <h4><span class="badge" style="float: right;">19</span> <a href="/date/2026-11/" title="2026-11 归档">2026-11</a></h4>
+                <h4><span class="badge" style="float: right;">26</span> <a href="/date/2026-11/" title="2026-11 归档">2026-11</a></h4>
             </li>
                         <li class="py-2">
                 <h4><span class="badge" style="float: right;">21</span> <a href="/date/2026-10/" title="2026-10 归档">2026-10</a></h4>

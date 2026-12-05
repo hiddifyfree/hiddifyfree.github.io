@@ -1,4 +1,4 @@
-# 「11月28日」最高速度21.1M/S，2026年Hiddify每天更新免费订阅节点地址分享  更新时间 2026-11-28 10:01:02
+# 「12月5日」最高速度21.6M/S，2026年Hiddify每天更新免费订阅节点地址分享  更新时间 2026-12-05 10:09:38
 所有免费clash节点都爬取自网络，请勿用于非法用途 。节点地址：<a href="https://hiddifyfree.github.io" target="_blank">点击跳转</a>
 
 ## clash使用教程：
@@ -9,23 +9,23 @@
 
 ### 免费Clash节点订阅链接
 
-- https://hiddifyfree.github.io/uploads/2026/11/0-20261128.yaml
-- https://hiddifyfree.github.io/uploads/2026/11/1-20261128.yaml
-- https://hiddifyfree.github.io/uploads/2026/11/2-20261128.yaml
-- https://hiddifyfree.github.io/uploads/2026/11/3-20261128.yaml
-- https://hiddifyfree.github.io/uploads/2026/11/4-20261128.yaml
+- https://hiddifyfree.github.io/uploads/2026/12/0-20261205.yaml
+- https://hiddifyfree.github.io/uploads/2026/12/1-20261205.yaml
+- https://hiddifyfree.github.io/uploads/2026/12/2-20261205.yaml
+- https://hiddifyfree.github.io/uploads/2026/12/3-20261205.yaml
+- https://hiddifyfree.github.io/uploads/2026/12/4-20261205.yaml
 
 ### 免费V2ray节点订阅链接
 
-- https://hiddifyfree.github.io/uploads/2026/11/0-20261128.txt
-- https://hiddifyfree.github.io/uploads/2026/11/1-20261128.txt
-- https://hiddifyfree.github.io/uploads/2026/11/2-20261128.txt
-- https://hiddifyfree.github.io/uploads/2026/11/3-20261128.txt
-- https://hiddifyfree.github.io/uploads/2026/11/4-20261128.txt
+- https://hiddifyfree.github.io/uploads/2026/12/0-20261205.txt
+- https://hiddifyfree.github.io/uploads/2026/12/1-20261205.txt
+- https://hiddifyfree.github.io/uploads/2026/12/2-20261205.txt
+- https://hiddifyfree.github.io/uploads/2026/12/3-20261205.txt
+- https://hiddifyfree.github.io/uploads/2026/12/4-20261205.txt
 
 ### 免费Sing-box节点订阅链接
 
-- https://hiddifyfree.github.io/uploads/2026/11/20261128.json
+- https://hiddifyfree.github.io/uploads/2026/12/20261205.json
 
 ## 更多Clash节点订阅 ：
 
